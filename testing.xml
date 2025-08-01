@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="OrangeHRM Test Suite">
+    <listeners>
+        <listener class-name="listener.SimpleListeners"/>
+    </listeners>
+<!--các script test được chạy trong quá trình test-->
+    <test name="LoginTest">
+        <classes>
+            <class name="script.LoginTest"/>
+        </classes>
+    </test>
+
+<!--    <test name="AddEmployeeTest">-->
+<!--        <classes>-->
+<!--            <class name="script.AddEmployeeTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+</suite>
